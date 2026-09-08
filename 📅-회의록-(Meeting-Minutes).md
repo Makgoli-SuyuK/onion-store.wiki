@@ -1,7 +1,3 @@
-# 📅 회의록 (Meeting Minutes)
-
----
-
 <details>
 <summary><b>2026-09-08 | SA 최종 점검</b></summary>
 
